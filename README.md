@@ -2,9 +2,10 @@
 
 ### Energy connects AI.
 
-[![Beta](https://img.shields.io/badge/status-public_beta-6c63ff)](https://github.com/AlphaStudioDE/gemini-bridge/releases)
-[![Windows](https://img.shields.io/badge/platform-Windows_x64-1484ff)](https://github.com/AlphaStudioDE/gemini-bridge/releases)
-[![Release](https://img.shields.io/badge/release-0.9.99-38c8ff)](https://github.com/AlphaStudioDE/gemini-bridge/releases)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-393e44)](https://github.com/AlphaStudioDE/gemini-bridge/releases/tag/v1.0.0-alpha.3)
+[![Public alpha](https://img.shields.io/badge/alpha-1.0.0--alpha.3-8ae7db)](https://github.com/AlphaStudioDE/gemini-bridge/releases/tag/v1.0.0-alpha.3)
+
+**[Download Gemini Bridge 1.0.0-alpha.3 for Windows](https://github.com/AlphaStudioDE/gemini-bridge/releases/download/v1.0.0-alpha.3/Gemini.Bridge.Setup.1.0.0-alpha.3.exe)** · [Release notes](https://github.com/AlphaStudioDE/gemini-bridge/releases/tag/v1.0.0-alpha.3) · [Verify the download](#download-and-verify) · [Previous beta](https://github.com/AlphaStudioDE/gemini-bridge/releases/tag/v0.9.99-beta)
 
 **Gemini Bridge is a Windows desktop assistant that connects Codex with Gemini and turns two separate AI environments into one coordinated project workflow.**
 
@@ -12,7 +13,15 @@ Codex can remain the place where the user plans, decides, reviews, and brings th
 
 The goal is simple: **use the right intelligence for the right part of the job — without losing control of the whole.**
 
-> Gemini Bridge is currently available as a public beta. The source code is not published at this stage.
+> This repository hosts Windows installers and public release notes. The application source code remains private.
+
+## Pick up where you left off
+
+It’s Monday morning. You remember the idea you had over the weekend, but which conversation had Friday’s working prototype? Open **Agent** and browse **My projects** in the new **Project Centre**. Find the project, check its last saved summary and choose the Antigravity conversation you want to resume. Add your idea to **Quick notes** and choose exactly which notes go into the next message.
+
+Starting fresh? Choose an empty folder, describe the first goal and review the opening message. You can save the draft and come back later. Codex is optional for this workflow.
+
+The new interface uses graphite surfaces, thin dividers and mint accents. Five animated waves follow the assistant as it listens, thinks and speaks. The setup wizard and Mini Panel share the same design, and your saved accent colour carries over.
 
 ## Why Gemini Bridge?
 
@@ -204,30 +213,38 @@ Gemini Bridge follows the main Windows language when supported and falls back to
 - Credentials remain handled by the official authentication flow or by an API key explicitly supplied by the user.
 - Problem reports are never sent silently: the user sees and approves the report content first.
 
-## Download the public beta
+## Download and verify
 
-Download the newest installer from **[GitHub Releases](https://github.com/AlphaStudioDE/gemini-bridge/releases)**.
+| Windows x64 | Download |
+| --- | --- |
+| **1.0.0-alpha.3** · Project Centre and refreshed interface | **[Download installer](https://github.com/AlphaStudioDE/gemini-bridge/releases/download/v1.0.0-alpha.3/Gemini.Bridge.Setup.1.0.0-alpha.3.exe)** · [Release notes](https://github.com/AlphaStudioDE/gemini-bridge/releases/tag/v1.0.0-alpha.3) |
+| 0.9.99 · Previous public beta | [Beta installer and checksum](https://github.com/AlphaStudioDE/gemini-bridge/releases/tag/v0.9.99-beta) |
 
-Current beta:
+The alpha installer is unsigned. Keep a separate backup of important work. To verify the file, open PowerShell in your download folder and run
 
-```text
-Gemini Bridge 0.9.99
-Windows x64
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Gemini.Bridge.Setup.1.0.0-alpha.3.exe'
 ```
 
-The beta installer is not yet signed with a commercial Authenticode certificate. Windows SmartScreen may therefore display an **Unknown publisher** warning. Verify the SHA-256 checksum shown in the release notes before running the installer.
+The SHA-256 for **1.0.0-alpha.3** is
+
+```text
+EA6FD85F54E5BB26F15A387E07323515CE5F2158954FE0E8DD525483AAEA951A
+```
+
+If the value differs, stop and download a fresh copy from the release page.
 
 ## Getting started
 
-1. Download the installer from the latest release.
+1. [Download the Windows installer](https://github.com/AlphaStudioDE/gemini-bridge/releases/download/v1.0.0-alpha.3/Gemini.Bridge.Setup.1.0.0-alpha.3.exe) and check the SHA-256 above.
 2. Run the installer and open Gemini Bridge.
 3. Start the guided configuration wizard.
 4. Connect the supported Google authentication method.
 5. Optionally install the Codex plugin and voice components.
 6. Run the final connection test.
-7. Describe a task, select a strategy, and start your first delegation.
+7. Check the folder and file access, then run a task or open **Agent** to select a project.
 
-## Beta feedback
+## Tester feedback
 
 This release is intended for early testers. Reports about setup, reliability, accessibility, translations, voice behaviour, Mini Panel layout, and real-world project workflows are especially valuable.
 
@@ -247,6 +264,10 @@ If Gemini Bridge helps your work and you would like to support its continued dev
 **Gemini Bridge łączy Codex z Gemini i pozwala świadomie dzielić pracę pomiędzy różne modele AI.** Codex może zachować pełny obraz projektu, jego cel oraz logikę integracji, a Gemini otrzymywać obszerne analizy albo precyzyjnie wydzielone zadania. Wynik wraca następnie do Codexa w celu sprawdzenia zmian, uruchomienia testów i połączenia go z całością. W odpowiednich zadaniach pomaga to oszczędzać kontekst oraz tokeny Codexa bez rezygnowania z końcowej kontroli jakości.
 
 Aplikacja oferuje sterowanie głosowe, kreator konfiguracji, siedem języków interfejsu, strategie automatyczne i hybrydowe, pamięć oraz odzyskiwanie pracy projektu, powiadomienia systemowe, własną oprawę dźwiękową oraz kompaktowy Mini Panel zintegrowany z pulpitem Windows.
+
+W wersji **1.0.0-alpha.3** kliknij **Agent**, aby otworzyć **Centrum projektów**. Z karuzeli możesz wrócić do wcześniejszej rozmowy i przekazać wybrane notatki. Nowy wygląd obejmuje też kreator konfiguracji i Mini Panel.
+
+**[Pobierz instalator dla Windows x64](https://github.com/AlphaStudioDE/gemini-bridge/releases/download/v1.0.0-alpha.3/Gemini.Bridge.Setup.1.0.0-alpha.3.exe)** · [Opis wydania i suma SHA-256](https://github.com/AlphaStudioDE/gemini-bridge/releases/tag/v1.0.0-alpha.3)
 
 ## Author
 
